@@ -1,6 +1,6 @@
 # Towards Interest-Guided Temporal Fatigue Modeling for Recommendation
 
-This repository provides the official implementation of **IGTF** (*nterest-Guided Temporal Fatigue modeling*), along with data preprocessing, training, and evaluation pipelines on the **KuaiRand-27K** dataset.
+This repository provides the official implementation of **IGTF** (*Interest-Guided Temporal Fatigue modeling*), along with data preprocessing, training, and evaluation pipelines on the **KuaiRand-27K** dataset.
 
 ## Environment Setup
 
