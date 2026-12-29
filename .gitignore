@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+outputs/
+saved_models/
+saved_summaries/
+*.pkl
+*.npz
+*.log
+.DS_Store

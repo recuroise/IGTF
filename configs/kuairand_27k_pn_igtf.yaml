@@ -1,0 +1,27 @@
+init_value: 0.01
+embed_l2: 1.0e-06
+layer_l2: 1.0e-06
+learning_rate: 0.001
+epochs: 10
+batch_size: 500
+EARLY_STOP: 2
+layer_sizes:
+- 100
+- 64
+item_embedding_dim: 32
+cate_embedding_dim: 8
+user_embedding_dim: 40
+att_heads: 4
+head_dim: 16
+short_dim: 40
+dp_kernel_heads: 4
+dp_rel_dim: 4
+dp_scales: 4
+max_seq_length: 200
+dp_hg_window: 40
+dp_scan_heads: 8
+dp_scan_dim: 16
+dp_scan_aug_w: 1.0
+dp_scan_aug_margin: 0.1
+dp_scan_aug_nmin: 4
+dp_scan_aug_nmax: 10
